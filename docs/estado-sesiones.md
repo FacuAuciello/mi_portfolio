@@ -151,3 +151,10 @@ Se leyó **todo el texto** de los apuntes y se completó la guía de estilo priv
 - **Botón "Mi CV"** al lado de LinkedIn. Abre `/cv-facundo-auciello.pdf` (constante `CV` en `src/data/enlaces.ts`). `public/robots.txt` y `public/_headers` piden que ese PDF no se indexe (`noindex`).
 - **Pendiente:** el PDF todavía no está en `public/`, así que el botón no lleva a nada hasta que Facundo pase el CV. Debe ser una versión pública (sin DNI, domicilio ni teléfono personal) y con los metadatos del PDF limpiados. Un CV público no se puede proteger del todo: lo que protege es no poner datos sensibles.
 - **Demos online:** las demos (consultorio y StockControl) siguen postergadas por ahora.
+
+## Sesión 4 — 2026-12-02: una sola página
+- **Se quitó la página para negocios** (botón "Para negocios", servicios, ejemplos, WhatsApp, router por hash) y con ella la barra de navegación. El portfolio queda como CV: presentación, proyectos y contacto.
+- **Se quitó StockControl** del portfolio (tarjeta y capturas). Su repositorio en GitHub no se tocó.
+- Todo lo quitado se puede recuperar del historial de git (commit `a351839`).
+- **CV agregado** (`public/cv-facundo-auciello.pdf`): es una versión para la web, sin teléfono, sin fecha de nacimiento y sin datos de las referencias. El CV completo **no va al repositorio**, que es público. Si se actualiza el CV, hay que volver a preparar la versión para la web antes de copiarla.
+- **Título: "Desarrollador Java Backend"** (reemplaza a "Full Stack"), para que coincida con el CV. Se actualizaron la presentación, `index.html` y `og.png`.

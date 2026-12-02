@@ -4,53 +4,6 @@
 }
 
 
-/* NAVBAR */
-
-/* barra transparente: no tiene fondo ni borde, se ve el fondo de la pagina, y se va con el scroll */
-.navbar {
-    width: 100%;
-
-    position: absolute;
-    top: 0;
-    left: 0;
-    z-index: 1000;
-
-    background: transparent;
-}
-
-.navbar-contenido {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    width: 100%;
-
-    padding: 10px 32px;
-
-    box-sizing: border-box;
-}
-
-.navbar-izquierda {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.navbar-contacto {
-    color: #ffffff;
-
-    text-decoration: none;
-    font-size: 16px;
-    font-weight: 600;
-
-    transition: opacity 0.2s ease;
-}
-
-.navbar-contacto:hover {
-    opacity: 0.7;
-}
-
-
 /* PRESENTACION */
 
 .presentacion {
@@ -510,34 +463,6 @@
 }
 
 
-/* NAVEGACION (inicio y negocios) */
-
-.navbar-izquierda {
-    gap: 22px;
-}
-
-.navbar-enlace {
-    color: #b6c2d9;
-
-    text-decoration: none;
-    font-size: 16px;
-    font-weight: 600;
-
-    transition: color 0.2s ease;
-}
-
-.navbar-enlace:hover {
-    color: #ffffff;
-}
-
-.navbar-contacto {
-    padding: 7px 14px;
-
-    border: 1px solid rgba(255, 255, 255, 0.28);
-    border-radius: 999px;
-}
-
-
 /* ENLACES DE LA PRESENTACION */
 
 .presentacion-enlaces {
@@ -585,12 +510,6 @@
 
 
 /* PROYECTOS: ESTADO Y ENLACES */
-
-/* el navbar es fijo: sin esto el titulo de la seccion queda tapado al saltar al ancla */
-.proyectos-seccion,
-.contacto {
-    scroll-margin-top: 56px;
-}
 
 .proyecto-contenido .proyecto-estado {
     margin-bottom: 12px;
@@ -664,21 +583,8 @@
         grid-template-columns: 1fr;
     }
 
-    .navbar-contenido {
-        padding: 10px 16px;
-    }
-
-    .navbar-izquierda {
-        gap: 14px;
-    }
-
-    .navbar-enlace,
-    .navbar-contacto {
-        font-size: 14px;
-    }
-
     .presentacion {
-        padding: 76px 16px 28px;
+        padding: 48px 16px 28px;
     }
 
     .presentacion h1 {

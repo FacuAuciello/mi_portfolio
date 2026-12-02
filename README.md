@@ -1,21 +1,15 @@
 # Portfolio de Facundo Auciello
 
-Sitio personal en **https://facundoauciello.com**. Está pensado para dos públicos, cada uno con su entrada:
-
-| Dirección | Para quién | Qué muestra |
-|---|---|---|
-| `facundoauciello.com` | Quien me evalúa para un puesto (CV, LinkedIn) | Presentación como **Desarrollador Java Full Stack**, mis proyectos con capturas, tecnologías y enlaces, y mis datos de contacto. |
-| `facundoauciello.com/#/negocios` | Dueños de negocios que necesitan una web o un sistema | Los servicios que ofrezco (páginas web, control de stock, turnos), con botón de consulta por WhatsApp. |
+Sitio personal en **https://facundoauciello.com**. Es una sola página pensada para quien me evalúa para un puesto (CV, LinkedIn): presentación como **Desarrollador Java Backend**, mis proyectos con capturas, tecnologías y enlaces, y mis datos de contacto.
 
 ## Proyectos que muestra
 
 - **[Consultorio Odontológico](https://github.com/FacuAuciello/consultorio-odontologico):** gestión de turnos, pacientes e historia clínica. Backend en Java y Spring Boot, frontend en React y TypeScript. Entregado a un cliente real; las capturas usan datos ficticios.
 - **[Conectar Docentes](https://www.conectardocentes.com.ar):** bolsa de trabajo para docentes de Mar del Plata. MVP en línea, todavía sin usuarios reales. Su repositorio es privado.
-- **[StockControl](https://github.com/FacuAuciello/stockcontrol-frontend):** control de stock para pequeños comercios (productos, movimientos, categorías e importación y exportación de Excel y CSV). Es una demo solo de frontend, con datos de ejemplo y sin backend.
 
 ## Tecnologías
 
-React 19 · TypeScript · Vite. Sin librerías de UI ni de rutas: el router es propio y está basado en el `#` de la URL (`src/utils/ruta.ts`). El contenido es estático: no hay backend ni llamadas a ninguna API.
+React 19 · TypeScript · Vite. Sin librerías de UI ni de rutas. El contenido es estático: no hay backend ni llamadas a ninguna API.
 
 ## Cómo correrlo
 
@@ -27,7 +21,7 @@ npm run lint       # ESLint
 npm run preview    # sirve el build de producción
 ```
 
-No hay tests automáticos: se verifica con `lint`, `build` y revisando a mano las rutas (`#/`, `#/negocios`, `#/negocios/stock`, `#/ejemplos/stock`).
+No hay tests automáticos: se verifica con `lint`, `build` y revisando la página a mano.
 
 ## Cómo se publica
 
@@ -44,10 +38,8 @@ Cada `git push` a `main` publica el sitio solo: **Cloudflare** clona el repo, co
 
 ```
 src/
-  data/         Proyectos, servicios y enlaces personales (lo que se edita para cambiar el contenido)
-  components/   Presentación, Proyectos, tarjeta de proyecto, Servicios y Contacto
-  ejemplos/     Página de ejemplos por servicio y su registro de demos
-  utils/        Router por hash y armado del enlace de WhatsApp
+  data/         Proyectos y enlaces personales (lo que se edita para cambiar el contenido)
+  components/   Presentación, Proyectos, tarjeta de proyecto y Contacto
 public/         Imágenes de los proyectos, favicon e imagen para compartir el enlace (og.png)
 docs/           Registro de lo que se fue haciendo y por qué
 ```
